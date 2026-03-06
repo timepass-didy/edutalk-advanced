@@ -1,0 +1,10 @@
+
+{
+"name": "EduTalk",
+"short_name": "EduTalk",
+"start_url": "/",
+"display": "standalone",
+"background_color": "#ffffff",
+"description": "AI powered study planner for students",
+"icons": []
+}
